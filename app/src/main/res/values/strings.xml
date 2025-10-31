@@ -1,0 +1,119 @@
+<resources>
+    <string name="app_name">Task Master</string>
+
+    <!-- Login & Register -->
+    <string name="login">Đăng nhập</string>
+    <string name="register">Đăng ký</string>
+    <string name="email">Email</string>
+    <string name="password">Mật khẩu</string>
+    <string name="confirm_password">Xác nhận mật khẩu</string>
+    <string name="full_name">Họ và tên</string>
+    <string name="dont_have_account">Chưa có tài khoản?</string>
+    <string name="already_have_account">Đã có tài khoản?</string>
+    <string name="forgot_password">Quên mật khẩu?</string>
+    <string name="welcome_back">Chào mừng trở lại!</string>
+    <string name="create_account">Tạo tài khoản mới</string>
+    <string name="register_subtitle">Tạo tài khoản mới</string>
+    <string name="login_link"> Đăng nhập</string>
+    <string name="user_icon">👤</string>
+
+    <!-- Tasks -->
+    <string name="my_tasks">Công việc của tôi</string>
+    <string name="add_task">Thêm công việc</string>
+    <string name="task_title">Tiêu đề</string>
+    <string name="task_description">Mô tả</string>
+    <string name="task_priority">Độ ưu tiên</string>
+    <string name="priority_high">Cao</string>
+    <string name="priority_medium">Trung bình</string>
+    <string name="priority_low">Thấp</string>
+    <string name="save">Lưu</string>
+    <string name="cancel">Hủy</string>
+    <string name="delete">Xóa</string>
+    <string name="edit">Sửa</string>
+    <string name="complete">Hoàn thành</string>
+    <string name="logout">Đăng xuất</string>
+    <string name="no_tasks">Chưa có công việc nào</string>
+    <string name="add_first_task">Thêm công việc đầu tiên của bạn!</string>
+    <string name="new_task">Công việc mới</string>
+    <string name="due_date">Ngày hết hạn</string>
+    <string name="select_date">Chọn ngày...</string>
+    <string name="tags">Thẻ</string>
+    <string name="tags_hint">Phân cách bằng dấu phẩy</string>
+    <string name="mark_as_favorite">Đánh dấu yêu thích</string>
+    <string name="task_title_placeholder">Task Title</string>
+    <string name="task_description_placeholder">Task description</string>
+    <string name="search_hint">Tìm kiếm...</string>
+    <string name="empty_state_icon">📭</string>
+
+    <!-- Messages -->
+    <string name="error_empty_fields">Vui lòng điền đầy đủ thông tin</string>
+    <string name="error_password_mismatch">Mật khẩu không khớp</string>
+    <string name="error_invalid_email">Email không hợp lệ</string>
+    <string name="error_login_failed">Đăng nhập thất bại</string>
+    <string name="success_register">Đăng ký thành công!</string>
+    <string name="success_task_added">Đã thêm công việc</string>
+    <string name="success_task_updated">Đã cập nhật công việc</string>
+    <string name="success_task_deleted">Đã xóa công việc</string>
+
+    <!-- Dashboard -->
+    <string name="welcome_morning">Chào buổi sáng</string>
+    <string name="motivation_message">Hãy hoàn thành mục tiêu hôm nay!</string>
+    <string name="stats_total">Tổng số</string>
+    <string name="stats_active">Đang làm</string>
+    <string name="stats_completed">Hoàn thành</string>
+    <string name="stats_upcoming">Sắp tới</string>
+    <string name="stats_zero">0</string>
+    <string name="quick_access">Truy cập nhanh</string>
+    <string name="all_tasks">Tất cả công việc</string>
+    <string name="completed_tasks">Đã hoàn thành</string>
+    <string name="favorite_tasks">Yêu thích</string>
+    <string name="chevron_right">›</string>
+
+    <!-- Profile -->
+    <string name="settings">Cài đặt</string>
+    <string name="edit_profile">Chỉnh sửa thông tin</string>
+    <string name="dark_mode">Chế độ tối</string>
+    <string name="delete_account">Xóa tài khoản</string>
+    <string name="profile_user_icon">👤</string>
+    <string name="default_user_name">Tên người dùng</string>
+    <string name="default_user_email">email@example.com</string>
+    <string name="change_avatar">Thay đổi ảnh đại diện</string>
+    <string name="choose_emoji">Chọn biểu tượng</string>
+    <string name="take_photo">Chụp ảnh</string>
+    <string name="choose_from_gallery">Chọn từ thư viện</string>
+    <string name="choose_emoji_avatar">Chọn biểu tượng emoji</string>
+
+    <!-- Dialog -->
+    <string name="close">Đóng</string>
+    <string name="not_set">Chưa đặt</string>
+    <string name="no_tags">Không có</string>
+    <string name="icon_calendar">📅</string>
+    <string name="icon_checkmark">✓</string>
+    <string name="icon_tag">🏷️</string>
+    <string name="edit_task">Chỉnh sửa</string>
+
+    <!-- Edit Profile -->
+    <string name="change_password_optional">Thay đổi mật khẩu (tùy chọn)</string>
+    <string name="current_password">Mật khẩu hiện tại</string>
+    <string name="new_password">Mật khẩu mới</string>
+    <string name="confirm_new_password">Xác nhận mật khẩu mới</string>
+    <string name="error_current_password_wrong">Mật khẩu hiện tại không đúng</string>
+    <string name="error_new_password_mismatch">Mật khẩu mới không khớp</string>
+    <string name="success_profile_updated">Cập nhật thông tin thành công</string>
+    <string name="error_email_exists">Email đã được sử dụng</string>
+
+    <!-- Search -->
+    <string name="search_folders">Tìm kiếm folder</string>
+    <string name="search_folders_hint">Nhập tên folder...</string>
+    <string name="search_button">Tìm kiếm</string>
+    <string name="cancel_button">Hủy</string>
+    <string name="search_empty_query">Vui lòng nhập từ khóa tìm kiếm</string>
+    <string name="search_no_results">Không tìm thấy folder nào với từ khóa: %s</string>
+    <string name="search_results_found">Tìm thấy %d folder</string>
+
+    <!-- Folder layout (3 folders per slide) -->
+    <string name="folder_icon_description">Folder icon</string>
+    <string name="search_folders_description">Search folders</string>
+    <string name="tasks_count">%d công việc</string>
+
+</resources>

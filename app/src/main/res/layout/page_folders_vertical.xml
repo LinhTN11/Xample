@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <!-- Fixed 3 folder items -->
+    <include
+        android:id="@+id/folder1"
+        layout="@layout/item_folder_vertical" />
+
+    <include
+        android:id="@+id/folder2"
+        layout="@layout/item_folder_vertical" />
+
+    <include
+        android:id="@+id/folder3"
+        layout="@layout/item_folder_vertical" />
+
+</LinearLayout>
+
